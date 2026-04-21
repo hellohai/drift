@@ -49,7 +49,6 @@ After clicking an issue to select the node:
 - The plugin only flags **solid color fills/strokes** (not gradients or images — these can't be bound to color variables in the same way)
 - Typography detection looks at the whole text node. Mixed-style nodes (with multiple styles applied) are also flagged
 - Spacing only checks auto-layout frames (frames with `layoutMode` set to `HORIZONTAL` or `VERTICAL`)
-- The plugin doesn't modify anything — it's read-only and guides you to fix things manually
 
 ---
 
